@@ -6,8 +6,8 @@
 ## 🌞&nbsp;Curiosities
  
 <ul>
- <li> 🙋‍♂️ I'm 21 years old </li>
- <li> 💼 I'm a Quality Assurance at Getnet and Fullstack Freelancer </li>
+ <li> 🙋‍♂️ I'm 23 years old </li>
+ <li> 💼 I'm a Software Engineer At Getnet, working with Payments Solutions </li>
  <li> 🔭 I’m currently studying Analysis and Systems Development at IFSUL</li>
  <li> 🏉 I have participated on FIRST Tech Challenge (FTC) Brazil tournament as java programmer </li>
  <li> 🚩 I live in RS/Brazil </li>
